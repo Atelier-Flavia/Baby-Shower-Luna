@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baby Luna — Baby Shower · 12 de Julio 2026</title>
+  <meta name="description" content="Celebramos la llegada de Baby Luna. Te invitamos a su baby shower el 12 de julio de 2026 en Santa Cruz, Bolivia." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section class="hero">
+
+    <!-- Estrellas flotantes decorativas -->
+    <i class="fa-solid fa-star floating-star" style="top:8%;left:8%;font-size:10px;--dur:4s;--delay:0s"></i>
+    <i class="fa-solid fa-star floating-star" style="top:15%;right:10%;font-size:7px;--dur:5s;--delay:1s"></i>
+    <i class="fa-solid fa-star floating-star" style="top:70%;left:5%;font-size:12px;--dur:6s;--delay:2s"></i>
+    <i class="fa-solid fa-star floating-star" style="top:80%;right:8%;font-size:8px;--dur:3.5s;--delay:.5s"></i>
+    <i class="fa-solid fa-star floating-star" style="top:40%;left:3%;font-size:6px;--dur:4.5s;--delay:1.5s"></i>
+    <i class="fa-solid fa-star floating-star" style="top:25%;right:5%;font-size:9px;--dur:5.5s;--delay:2.5s"></i>
+
+    <!-- Hojas decorativas -->
+    <i class="fa-solid fa-leaf floating-leaf" style="top:10%;left:18%;font-size:22px;--dur:6s;--delay:0s"></i>
+    <i class="fa-solid fa-leaf floating-leaf" style="top:75%;right:16%;font-size:18px;--dur:7s;--delay:2s;transform:scaleX(-1)"></i>
+    <i class="fa-solid fa-leaf floating-leaf" style="top:50%;left:8%;font-size:14px;--dur:5s;--delay:1s"></i>
+    <i class="fa-solid fa-leaf floating-leaf" style="top:35%;right:12%;font-size:16px;--dur:8s;--delay:3s;transform:scaleX(-1)"></i>
+
+    <!-- Marco ornamental triple con íconos en el anillo -->
+    <div class="hero-ring-outer">
+      <!-- 8 decos en el anillo -->
+      <div class="ring-deco">
+        <div class="ring-deco-item"><i class="fa-solid fa-star"></i></div>
+        <div class="ring-deco-item"><i class="fa-solid fa-leaf"></i></div>
+        <div class="ring-deco-item"><i class="fa-solid fa-heart"></i></div>
+        <div class="ring-deco-item"><i class="fa-solid fa-leaf"></i></div>
+        <div class="ring-deco-item"><i class="fa-solid fa-moon"></i></div>
+        <div class="ring-deco-item"><i class="fa-solid fa-leaf"></i></div>
+        <div class="ring-deco-item"><i class="fa-solid fa-star"></i></div>
+        <div class="ring-deco-item"><i class="fa-solid fa-leaf"></i></div>
+      </div>
+
+      <div class="hero-ring-mid">
+        <div class="hero-ring-inner">
+          <div class="ring-icon-wrap">
+            <i class="fa-solid fa-moon"></i>
+          </div>
+          <p class="ring-eyebrow">Baby Shower</p>
+          <p class="ring-name">Luna</p>
+          <div class="ring-rule"></div>
+          <p class="ring-date">12 · 07 · 2026</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Título principal -->
+    <p class="hero-intro">Con todo el amor del mundo, te invitamos a celebrar la llegada de</p>
+    <h1 class="hero-headline">Baby <span>Luna</span></h1>
+    <p class="hero-tagline">Está en camino y ya la amamos infinito</p>
+
+    <!-- Pills de datos -->
+    <div class="hero-pills">
+      <span class="pill"><i class="fa-regular fa-calendar"></i> Domingo 12 de Julio · 2026</span>
+      <span class="pill"><i class="fa-solid fa-location-dot"></i> Santa Cruz, Bolivia</span>
+      <span class="pill"><i class="fa-regular fa-clock"></i> 15:00 hs</span>
+    </div>
+
+    <!-- Ola de transición -->
+    <div class="hero-wave">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#1E3A28" d="
+          M0,40
+          C180,80 360,0  540,40
+          C720,80 900,0 1080,40
+          C1260,80 1380,20 1440,40
+          L1440,80 L0,80 Z
+        "/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       COUNTDOWN
+  ══════════════════════════════════════ -->
+  <section class="cd-section">
+    <div class="cd-wrap reveal">
+      <p class="cd-eyebrow">
+        <i class="fa-regular fa-clock"></i>
+        Faltan para el baby shower
+      </p>
+      <h2 class="cd-headline">La espera ya casi termina</h2>
+      <div class="cd-grid">
+        <div class="cd-card">
+          <i class="fa-regular fa-calendar cd-icon"></i>
+          <span class="cd-num" id="cd-days">—</span>
+          <span class="cd-unit">Días</span>
+        </div>
+        <div class="cd-card">
+          <i class="fa-regular fa-clock cd-icon"></i>
+          <span class="cd-num" id="cd-hours">—</span>
+          <span class="cd-unit">Horas</span>
+        </div>
+        <div class="cd-card">
+          <i class="fa-solid fa-hourglass-half cd-icon"></i>
+          <span class="cd-num" id="cd-mins">—</span>
+          <span class="cd-unit">Min</span>
+        </div>
+        <div class="cd-card">
+          <i class="fa-solid fa-stopwatch cd-icon"></i>
+          <span class="cd-num" id="cd-secs">—</span>
+          <span class="cd-unit">Seg</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ola inferior salida -->
+    <div class="wave-divider">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path fill="#F8FBF4" d="M0,28 C360,56 1080,0 1440,28 L1440,56 L0,56 Z"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       DETALLES
+  ══════════════════════════════════════ -->
+  <section class="section">
+    <div class="section-inner">
+
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <div class="section-tag-icon"><i class="fa-solid fa-location-dot"></i></div>
+          Los detalles
+        </div>
+        <h2 class="section-title">Una tarde llena de <em>amor y alegría</em></h2>
+        <p class="section-subtitle">Todo lo que necesitás saber para acompañarnos en este momento tan especial.</p>
+      </div>
+
+      <div class="detail-grid">
+        <div class="detail-card reveal">
+          <div class="dc-top">
+            <div class="dc-icon"><i class="fa-solid fa-map-pin"></i></div>
+            <div>
+              <span class="dc-badge">Dónde</span>
+              <h3 class="dc-title">Jardín La Familia González</h3>
+            </div>
+          </div>
+          <div class="dc-divider"></div>
+          <p class="dc-info">
+            Av. Mutualista 560<br />
+            Santa Cruz de la Sierra<br />
+            Bolivia<br /><br />
+            <strong>Cómo llegar</strong> — a 2 cuadras del mercado municipal, zona norte.
+          </p>
+        </div>
+
+        <div class="detail-card reveal">
+          <div class="dc-top">
+            <div class="dc-icon"><i class="fa-regular fa-clock"></i></div>
+            <div>
+              <span class="dc-badge">Cuándo</span>
+              <h3 class="dc-title">Domingo 12 de Julio</h3>
+            </div>
+          </div>
+          <div class="dc-divider"></div>
+          <p class="dc-info">
+            <strong>15:00 hs</strong> — apertura de puertas<br />
+            <strong>15:30 hs</strong> — bienvenida oficial<br />
+            <strong>19:00 hs</strong> — cierre de la celebración<br /><br />
+            Dresscode libre · al aire libre
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       AGENDA
+  ══════════════════════════════════════ -->
+  <section class="section agenda-section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <div class="section-tag-icon"><i class="fa-regular fa-calendar-check"></i></div>
+          Programa del día
+        </div>
+        <h2 class="section-title">¿Qué <em>vamos a hacer</em>?</h2>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="tl-time">
+            <span class="tl-time-badge">15:00</span>
+            <div class="tl-icon-sm"><i class="fa-solid fa-door-open"></i></div>
+          </div>
+          <p class="tl-name">Recepción de invitados</p>
+          <p class="tl-desc">Bienvenida con aperitivo, decoración temática luna y estrellitas.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-time">
+            <span class="tl-time-badge">15:45</span>
+            <div class="tl-icon-sm"><i class="fa-solid fa-gamepad"></i></div>
+          </div>
+          <p class="tl-name">Juegos y dinámicas</p>
+          <p class="tl-desc">Actividades especiales para toda la familia, con premios.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-time">
+            <span class="tl-time-badge">16:30</span>
+            <div class="tl-icon-sm"><i class="fa-solid fa-gift"></i></div>
+          </div>
+          <p class="tl-name">Apertura de regalos</p>
+          <p class="tl-desc">El momento más esperado, con la mamá de Luna como protagonista.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-time">
+            <span class="tl-time-badge">17:30</span>
+            <div class="tl-icon-sm"><i class="fa-solid fa-cake-candles"></i></div>
+          </div>
+          <p class="tl-name">Torta y brindis</p>
+          <p class="tl-desc">¡Brindamos por la llegada de nuestra pequeña Luna!</p>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-time">
+            <span class="tl-time-badge">18:30</span>
+            <div class="tl-icon-sm"><i class="fa-solid fa-camera"></i></div>
+          </div>
+          <p class="tl-name">Sesión fotográfica</p>
+          <p class="tl-desc">Recuerdo para todos. ¡Tráete tu mejor sonrisa!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       LISTA DE REGALOS
+  ══════════════════════════════════════ -->
+  <section class="section gift-section">
+    <div class="section-inner">
+      <div class="section-header center reveal">
+        <div class="section-tag" style="justify-content:center; display:inline-flex;">
+          <div class="section-tag-icon"><i class="fa-solid fa-gift"></i></div>
+          Lista de regalos
+        </div>
+        <h2 class="section-title">Si querés hacerle un regalo a <em>Luna</em></h2>
+        <p class="section-subtitle center">Cualquier cosa hecha con amor es el mejor regalo. Acá algunas ideas:</p>
+      </div>
+
+      <div class="gift-grid reveal">
+        <div class="gift-card">
+          <div class="gift-icon"><i class="fa-solid fa-shirt"></i></div>
+          <p class="gift-name">Ropa de bebé</p>
+          <p class="gift-desc">Talle 0-6 meses, colores suaves</p>
+        </div>
+        <div class="gift-card">
+          <div class="gift-icon"><i class="fa-solid fa-baby"></i></div>
+          <p class="gift-name">Pañales y toallitas</p>
+          <p class="gift-desc">Nunca sobran, siempre son útiles</p>
+        </div>
+        <div class="gift-card">
+          <div class="gift-icon"><i class="fa-solid fa-book-open"></i></div>
+          <p class="gift-name">Cuentos infantiles</p>
+          <p class="gift-desc">Para leerle desde los primeros días</p>
+        </div>
+        <div class="gift-card">
+          <div class="gift-icon"><i class="fa-solid fa-pump-soap"></i></div>
+          <p class="gift-name">Cuidado e higiene</p>
+          <p class="gift-desc">Cremas, shampoos y aceites para bebé</p>
+        </div>
+        <div class="gift-card">
+          <div class="gift-icon"><i class="fa-solid fa-moon"></i></div>
+          <p class="gift-name">Juguetes sensoriales</p>
+          <p class="gift-desc">Sonajeros, peluches, móviles</p>
+        </div>
+        <div class="gift-card">
+          <div class="gift-icon"><i class="fa-solid fa-star"></i></div>
+          <p class="gift-name">Sorpresas especiales</p>
+          <p class="gift-desc">Todo lo que salga del corazón</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       PREDICCIÓN
+  ══════════════════════════════════════ -->
+  <section class="pred-section">
+    <div class="pred-inner">
+      <div class="pred-card reveal">
+        <div class="pred-corner-br"></div>
+
+        <div class="pred-badge">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          Juego del baby shower
+        </div>
+
+        <h2 class="pred-title">¿Cómo creés que será <em>Luna</em>?</h2>
+        <p class="pred-sub">
+          Elegí tu predicción. La descubriremos juntos cuando llegue al mundo.
+        </p>
+
+        <div class="pred-opts">
+          <button class="pred-opt" onclick="predict(this, 'tranquila')">
+            <div class="pred-opt-icon"><i class="fa-solid fa-moon"></i></div>
+            <span class="pred-opt-label">Tranquila</span>
+            <span class="pred-opt-sub">Duerme, sonríe y trae calma</span>
+          </button>
+          <button class="pred-opt" onclick="predict(this, 'activa')">
+            <div class="pred-opt-icon"><i class="fa-solid fa-bolt"></i></div>
+            <span class="pred-opt-label">Muy activa</span>
+            <span class="pred-opt-sub">Energía y travesuras sin parar</span>
+          </button>
+        </div>
+
+        <p class="pred-result" id="pred-result"></p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       LIBRO DE MENSAJES
+  ══════════════════════════════════════ -->
+  <section class="section book-section" style="background: var(--cream-dk);">
+    <div class="section-inner">
+      <div class="section-header center reveal">
+        <div class="section-tag" style="justify-content:center; display:inline-flex;">
+          <div class="section-tag-icon"><i class="fa-solid fa-book-open"></i></div>
+          Libro de mensajes
+        </div>
+        <h2 class="section-title">Dejale un mensaje a <em>Luna</em></h2>
+        <p class="section-subtitle center">
+          Lo leerá cuando sea grande. Tu cariño quedará guardado para siempre.
+        </p>
+      </div>
+
+      <div class="book-card reveal">
+        <div class="book-card-top">
+          <i class="fa-solid fa-feather-pointed"></i>
+          <div class="book-card-top-txt">
+            <h3>Escribile a Luna</h3>
+            <p>Tu mensaje será un recuerdo eterno</p>
+          </div>
+        </div>
+        <form class="book-form" id="bookForm">
+          <div class="book-field">
+            <i class="fa-regular fa-user"></i>
+            <input class="book-input" type="text" placeholder="Tu nombre" required />
+          </div>
+          <div class="book-field">
+            <i class="fa-solid fa-heart"></i>
+            <textarea class="book-textarea" placeholder="Escribí tu mensaje, deseo o consejo para Luna..." required></textarea>
+          </div>
+          <button type="submit" class="book-submit">
+            <i class="fa-solid fa-paper-plane"></i>
+            Dejar mi mensaje
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       RSVP
+  ══════════════════════════════════════ -->
+  <section class="rsvp-section">
+    <div class="rsvp-wrap">
+      <p class="cd-eyebrow" style="margin-bottom: 10px;">
+        <i class="fa-regular fa-envelope"></i>
+        Confirmar asistencia
+      </p>
+      <h2 style="font-family: var(--ff-script); font-size: clamp(38px,7vw,60px); color:#fff; margin-bottom:8px;">
+        ¿Venís a celebrar?
+      </h2>
+      <p style="font-size:13px; font-weight:300; color:rgba(255,255,255,.4); line-height:1.7;">
+        Avisanos antes del <strong style="color:rgba(255,255,255,.7);">5 de julio de 2026</strong>
+      </p>
+
+      <div class="rsvp-card">
+        <form class="rsvp-form" id="rsvpForm">
+          <div class="rsvp-field">
+            <i class="rsvp-field-icon fa-regular fa-user"></i>
+            <input class="rsvp-input" type="text" placeholder="Tu nombre completo" required />
+          </div>
+          <div class="rsvp-field">
+            <i class="rsvp-field-icon fa-solid fa-mobile-screen"></i>
+            <input class="rsvp-input" type="tel" placeholder="WhatsApp" />
+          </div>
+          <div class="rsvp-field">
+            <i class="rsvp-field-icon fa-solid fa-users"></i>
+            <input class="rsvp-input" type="number" placeholder="¿Cuántas personas asisten?" min="1" max="10" />
+          </div>
+          <div class="rsvp-field">
+            <i class="rsvp-field-icon fa-solid fa-utensils"></i>
+            <select class="rsvp-input" style="cursor:pointer;">
+              <option value="" disabled selected>¿Tenés restricción alimentaria?</option>
+              <option>Sin restricciones</option>
+              <option>Vegetariano</option>
+              <option>Vegano</option>
+              <option>Sin TACC / Celíaco</option>
+              <option>Alergia a mariscos</option>
+            </select>
+          </div>
+          <button type="submit" class="rsvp-btn">
+            <i class="fa-solid fa-check"></i>
+            Confirmar asistencia
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Ola superior de salida -->
+    <div class="wave-divider" style="margin-top: 72px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path fill="#101E14" d="M0,24 C480,48 960,0 1440,24 L1440,48 L0,48 Z"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-deco">
+      <div class="footer-deco-line"></div>
+      <div class="footer-deco-center">
+        <i class="fa-solid fa-leaf"></i>
+        <i class="fa-solid fa-moon"></i>
+        <i class="fa-solid fa-leaf"></i>
+      </div>
+      <div class="footer-deco-line r"></div>
+    </div>
+
+    <h2 class="footer-name">Baby <span>Luna</span></h2>
+
+    <div class="footer-info">
+      <span><i class="fa-regular fa-calendar"></i> Domingo 12 · 07 · 2026</span>
+      <span>·</span>
+      <span><i class="fa-solid fa-location-dot"></i> Santa Cruz, Bolivia</span>
+      <span>·</span>
+      <span><i class="fa-regular fa-clock"></i> 15:00 hs</span>
+    </div>
+
+    <div class="footer-note">
+      <i class="fa-solid fa-heart"></i>
+      Hecha con amor · esperándola con todo el corazón
+    </div>
+
+    <p class="footer-credit">Diseño por Céleste Invitaciones · flaviainvitaciones.com</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
